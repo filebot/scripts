@@ -47,11 +47,12 @@ def episodeList = shows.collectMany{ s ->
 
 // check for episode information changes
 if (_args.strict) {
-	def actual = episodeList.collectEntries{ e -> [e.id, e as String] }
-	def expected = episodes.collectEntries{ e -> [e.id, e as String] }
+	def actual = episodeList.collectEntries{ e -> [[e.seriesInfo, e.id].join('::'), e as String] }
+	def expected = episodes.collectEntries{ e -> [[e.seriesInfo, e.id].join('::'), e as String] }
+
 	expected.each{ k, v ->
 		if (v != actual[k]) {
-			help "* Episode #$k has changed: $v -> ${actual[k]}"
+			help "* Episode [$k] has changed: [$v] => [${actual[k]}]"
 		}
 	}
 }
