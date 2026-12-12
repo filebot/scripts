@@ -167,8 +167,8 @@ println 'JRE: ' + Settings.JavaRuntimeIdentifier
 
 try {
 	def runtime = sys.'java.version'.split(/\D+/)[0] as int
-	if (runtime < 17) {
-		log.warning "WARNING: Future releases of FileBot will require JRE 17 or higher"
+	if (runtime < 21) {
+		log.warning "WARNING: Future releases of FileBot will require JRE 21 or higher"
 	}
 } catch(Throwable error) {
 	// ignore
