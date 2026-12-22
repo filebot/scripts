@@ -7,7 +7,7 @@ and much more powerful. The provided functions are the same as
 in the CLI and parameter usage is also exactly the same.
 
 ## Links
-* [Usage and Examples](https://www.filebot.net/forums/viewtopic.php?t=5)
+* [Usage and Examples](https://forum.filebot.net/viewtopic.php?t=5)
 * [AMC Script Manual](https://www.filebot.net/amc.html)
 
 ## Clone
